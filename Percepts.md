@@ -1,4 +1,3 @@
-# Percepts
 Agents can perceive the following (depending in their type):
 
 * *base(X, Y, Start, Region)*
