@@ -9,10 +9,11 @@ Agents have the following actions available (depending on their type). Note that
 * **train(Type)**: Trains a unit of *Type*.
 
 ### Units (including flying buildings)
-* **attack(TargetId)**: Attacks the target identified by *TargetId*.
-* **attack(X,Y)**: Moves to *(X,Y)* and attacks enemies detected while moving.  
 * **move(X, Y)**: Moves to *(X,Y)*.
 
+### Offensive units 
+* **attack(TargetId)**: Attacks the target identified by *TargetId*.
+* **attack(X,Y)**: Moves to *(X,Y)* and attacks enemies detected while moving.  
 
 ### Workers
 * **build(Type, X, Y)**: Builds building of *Type* at *(X,Y)*.
