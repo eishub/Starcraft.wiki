@@ -4,6 +4,7 @@ The guide assumes:
 - The scbw-mas project has been checked out.
 - StarCraft: Brood War with ChaosLauncher has been setup.
 
+### Steps
 1. Install GOAL (see http://mmi.tudelft.nl/trac/goal/wiki/Releases)
 2. Open [eclipse-folder]/plugins/org.eclipse.gdt_[versionnumber]/lib
 3. Copy the following files into the win64-folder
