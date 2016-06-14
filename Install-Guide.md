@@ -1,7 +1,7 @@
 Welcome to the Starcraft wiki!
 
 ### How to install
-
+* Make sure you have GOAL installed: ([GOAL](http://goalhub.github.io/eclipse/)).
 * Download the newest released MSI installer ([Releases](https://github.com/eishub/Starcraft/releases))
 * Install the Starcraft Environment.
 * Move the folder: /mapData to your eclipse folder.
