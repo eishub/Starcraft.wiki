@@ -4,7 +4,7 @@ Welcome to the Starcraft wiki!
 * Make sure you have GOAL installed: ([GOAL](http://goalhub.github.io/eclipse/)).
 * Download the newest released MSI installer ([Releases](https://github.com/eishub/Starcraft/releases))
 * Install the Starcraft Environment.
-* Move the folder: /mapData to your eclipse folder.
+* Move the folder: _/mapData_ to your eclipse folder.
 * Set the path in your mas2g to the Starcraft Environmet jar (you can move the environment where ever you want).
 * Run the ChaosLauncher (Can be found in _C:/Starcraft/ChaosLauncher/_) as administrator.
 * Enable the BWAPI Injector and enable W-mode for convenience.
