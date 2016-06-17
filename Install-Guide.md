@@ -3,7 +3,7 @@ Welcome to the Starcraft wiki!
 ### How to install
 1. Make sure you have GOAL installed: ([GOAL](http://goalhub.github.io/eclipse/)).
 1. Download the newest released MSI installer ([Releases](https://github.com/eishub/Starcraft/releases))
-1. Install the Starcraft Environment.
+1. Install the StarCraft connector.
 1. Move the folder: _/mapData_ to your eclipse folder.
 1. Set the path in your mas2g to the Starcraft Environmet jar (you can move the environment where ever you want).
 1. Run the ChaosLauncher (Can be found in _C:/Starcraft/ChaosLauncher/_) as administrator.
