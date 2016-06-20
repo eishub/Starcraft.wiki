@@ -14,4 +14,4 @@ Welcome to the Starcraft wiki!
 1. Enjoy the fun!
 
 ## Environment Manual
-The environment manual can be found here: ([Manual](https://www.sharelatex.com/project/55d242a9f18581b0354182a9))
+The environment manual can be found here: ([Manual](https://github.com/eishub/Starcraft/blob/master/doc/resources/Starcraft%20Environment%20Manual.pdf))
