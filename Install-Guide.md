@@ -1,5 +1,5 @@
 ### How to install
-1. Make sure you have GOAL installed: ([GOAL](http://goalhub.github.io/eclipse/)).
+1. Make sure you have GOAL installed for Eclipse: ([GOAL](http://goalhub.github.io/eclipse/)).
 2. Download the newest version of the installer ([Releases](https://github.com/eishub/Starcraft/releases))
 3. Install the installer downloaded in step 2.
 4. Start Eclipse in administrator mode.
