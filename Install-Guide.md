@@ -2,7 +2,7 @@ Welcome to the Starcraft wiki!
 
 ### How to install
 1. Make sure you have GOAL installed: ([GOAL](http://goalhub.github.io/eclipse/)).
-2. Download the newest released MSI installer ([Releases](https://github.com/eishub/Starcraft/releases))
+2. Download the newest version of the installer ([Releases](https://github.com/eishub/Starcraft/releases))
 3. Install the installed downloaded in step 2.
 4. Start Eclipse in administrator mode.
 5. Navigate to one of the Example projects which can be found in the _(InstallPath)\ExampleBots_ folder. Set the path in the mas2g file to the Starcraft connector jar (you can place the connector in any folder you want as long as the absoluth path is pointing to it in the mas2g).
