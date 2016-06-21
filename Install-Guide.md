@@ -4,7 +4,7 @@
 3. Install the installer downloaded in step 2.
 4. Start Eclipse in administrator mode.
 5. Navigate to one of the Example projects which can be found in the _(InstallPath)\ExampleBots_ folder. Set the path in the mas2g file to the Starcraft connector jar (you can place the connector in any folder you want as long as the absoluth path is pointing to it in the mas2g).
-6. Run the ChaosLauncher (Can be found in _(Starcraft)/ChaosLauncher/_) as administrator.
+6. Run the ChaosLauncher (Can be found in _(Starcraft Folder)/ChaosLauncher/_) as administrator.
 8. Navigate to Settings > Installpath and set the path of the ChaosLauncher to your starcraft installation folder
 7. Enable the checkbox for the BWAPI Injector inside the ChaosLauncher and the checkbox for W-mode.
 9. Run the GOAL Project (You can choose any of the ExampleBots for this step).
