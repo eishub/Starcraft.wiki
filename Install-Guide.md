@@ -15,4 +15,5 @@
 11. Run the GOAL Project (You can choose any of the ExampleBots for this step).
 12. Click on the start button in the ChaosLauncher.
 13. The first time the MAS plays on a map, it will take a while to load because of map generation (Note that this can take up to 5 minutes, depending on your system).
+15. The environment manual is located [here](https://github.com/eishub/Starcraft/blob/master/doc/resources/Starcraft%20Environment%20Manual.pdf)
 14. Enjoy the fun!
