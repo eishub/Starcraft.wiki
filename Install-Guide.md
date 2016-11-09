@@ -2,6 +2,7 @@
 
 1. Download ​[Starcraft zip file](https://surfdrive.surf.nl/files/index.php/s/yAuzrGXKVgXtQUX)
 2. unzip the starcraft zip file to ```C:\Starcraft```
+3. Download and install [java](https://www.java.com/en/download/)
 3. Install [Eclipse](http://www.eclipse.org/downloads/) (IDE for java developers) if you do not yet have it.
 3. Install the [GOAL Eclipse plugin](http://goalhub.github.io/eclipse/).
 4. Download the newest version of the installer ([Releases](https://github.com/eishub/Starcraft/releases))
