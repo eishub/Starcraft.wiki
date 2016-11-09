@@ -1,4 +1,7 @@
 ### How to install
+
+1. Download [StarCraft zip file (the game)](​https://surfdrive.surf.nl/files/index.php/s/yAuzrGXKVgXtQUX) 
+2. unzip the starcraft zip file to {{{C:\Starcraft}}}
 1. Make sure you have GOAL installed for Eclipse: ([GOAL](http://goalhub.github.io/eclipse/)).
 2. Download the newest version of the installer ([Releases](https://github.com/eishub/Starcraft/releases))
 3. Install the installer downloaded in step 2.
