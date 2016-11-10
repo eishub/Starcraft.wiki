@@ -9,9 +9,17 @@ Required: Windows **64 bits**
 3. Download and install [java version 8 or higher](https://www.java.com/en/download/)
 3. Install [Eclipse](http://www.eclipse.org/downloads/) (IDE for java developers) if you do not yet have it.
 3. Install the [GOAL Eclipse plugin](http://goalhub.github.io/eclipse/).
-4. Download and install the newest version of the connector ([Releases](https://github.com/eishub/Starcraft/releases))
+4. Download and install the newest version of the connector ([Releases](https://github.com/eishub/Starcraft/releases)). We assume here you install in ```C:\Program Files\StarCraft connector\```
 6. Start Eclipse in administrator mode.
-7. Navigate to one of the Example projects which can be found in the _(InstallPath)\ExampleBots_ folder. Set the path in the mas2g file to the Starcraft connector jar (you can place the connector in any folder you want as long as the absoluth path is pointing to it in the mas2g).
+7. Import an example project from  as follows
+ * File/Import menu
+ * GOAL Agent Programming / Existing GOAL project
+ * enable "copy into workspace"
+ * browse to ```C:\Program Files\StarCraft connector\ExampleBots```
+ * select a mas2g file from one of the examples and click Open
+ * Finish
+ * Copy the ```C:\Program Files\StarCraft connector\StarCraft connector.jar``` into your project in the Eclipse workspace 
+ * edit the example mas2g file in your workspace, and change the text ```"../../StarCraft connector.jar"``` in ```"StarCraft connector.jar"``` 
 8. Run the ChaosLauncher (Can be found in _(Starcraft Folder)/ChaosLauncher/_) as administrator.
 9. Navigate to Settings > Installpath and set the path of the ChaosLauncher to your starcraft installation folder
 10. Enable the checkbox for the BWAPI Injector inside the ChaosLauncher and the checkbox for W-mode.
