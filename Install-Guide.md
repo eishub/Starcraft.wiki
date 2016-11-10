@@ -1,6 +1,6 @@
 ### How to install
 
-1. Download ​[Starcraft zip file](https://surfdrive.surf.nl/files/index.php/s/ljIBYsOqJVO5rU2)
+1. Download ​[Starcraft zip file](https://surfdrive.surf.nl/files/index.php/s/ljIBYsOqJVO5rU2). WARNING: virus scanners like Immunet will throw away this file as soon as they get it scanned. You may have to disable virus scanners to install this.
 2. unzip the starcraft zip file to ```C:\Starcraft```
 3. Download and install [java version 8 or higher](https://www.java.com/en/download/)
 3. Install [Eclipse](http://www.eclipse.org/downloads/) (IDE for java developers) if you do not yet have it.
