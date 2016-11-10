@@ -20,7 +20,7 @@ Required: Windows **64 bits**
  * Finish
  * Copy the ```C:\Program Files\StarCraft connector\StarCraft connector.jar``` into your project in the Eclipse workspace 
  * edit the example mas2g file in your workspace, and change the text ```"../../StarCraft connector.jar"``` in ```"StarCraft connector.jar"``` 
-8. Run C:\Starcraft\ChaosLauncher\Chaoslauncher as administrator. You will get a warning about an incorrect path, click ok.
+8. Run ```C:\Starcraft\ChaosLauncher\Chaoslauncher``` as administrator. You will get a warning about an incorrect path, click ok.
 9. Navigate to Settings > Installpath and set the Starcraft Install path to ```C:\Starcraft``` and restart the launcher at the prompt.
 10. Enable the checkbox for the BWAPI Injector inside the ChaosLauncher and the checkbox for W-mode.
 11. Run the GOAL Project (You can choose any of the ExampleBots for this step).
