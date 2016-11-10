@@ -11,7 +11,7 @@ Required: Windows **64 bits**
 3. Install the [GOAL Eclipse plugin](http://goalhub.github.io/eclipse/).
 4. Download and install the newest version of the connector ([Releases](https://github.com/eishub/Starcraft/releases)). We assume here you install in ```C:\Program Files\StarCraft connector\```
 6. Start Eclipse in administrator mode.
-7. Import an example project from  as follows
+7. Import an example project in Eclipse as follows:
  * File/Import menu
  * GOAL Agent Programming / Existing GOAL project
  * enable "copy into workspace"
