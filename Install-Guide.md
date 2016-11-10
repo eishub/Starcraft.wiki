@@ -13,6 +13,6 @@
 10. Enable the checkbox for the BWAPI Injector inside the ChaosLauncher and the checkbox for W-mode.
 11. Run the GOAL Project (You can choose any of the ExampleBots for this step).
 12. Click on the start button in the ChaosLauncher.
-13. The first time the MAS plays on a map, it will take a while to load because of map generation (Note that this can take up to 5 minutes, depending on your system).
+13. The first time the MAS plays on a map, it will take a while to load because of map generation (Note that this can take up to 5 minutes, depending on your system). You will also see a message saying: Failed to load: AI module = NULL, this is correct.
 15. The environment manual is located [here](https://github.com/eishub/Starcraft/blob/master/doc/resources/Starcraft%20Environment%20Manual.pdf)
 14. Enjoy the fun!
