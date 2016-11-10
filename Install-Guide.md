@@ -2,7 +2,7 @@
 
 Required: Windows **64 bits**
 
-WARNING: virus scanners like Immunet, Windows Defender and Windows SmartScreen will give warnings and even throw away downloaded files, both starcraft and the connector apparently are suspected. You may have to disable virus scanners to install this.
+**WARNING**: virus scanners like Immunet, Windows Defender and Windows SmartScreen will give warnings and even throw away downloaded files, both starcraft and the connector apparently are suspected. You may have to disable virus scanners to install this.
 
 1. Download ​[Starcraft zip file](https://surfdrive.surf.nl/files/index.php/s/ljIBYsOqJVO5rU2). 
 2. unzip the starcraft zip file to ```C:\Starcraft```
