@@ -4,7 +4,7 @@ Required: Windows **64 bits**
 
 **WARNING**: virus scanners like Immunet, Windows Defender and Windows SmartScreen will give warnings and even throw away downloaded files; both StarCraft and the connector might be suspected. You may therefore have to disable virus scanners for this installation.
 
-1. Download the ​[StarCraft ZIP file](https://surfdrive.surf.nl/files/index.php/s/ljIBYsOqJVO5rU2). 
+1. Download the ​[StarCraft ZIP file](https://surfdrive.surf.nl/files/index.php/s/ljIBYsOqJVO5rU2){:target="_blank"}
 2. Unzip the file to ```C:\Starcraft```
 3. Download and install [JDK 7 or higher](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 3. Install [Eclipse](http://www.eclipse.org/downloads) (IDE for Java developers).
