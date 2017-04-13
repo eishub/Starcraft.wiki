@@ -4,7 +4,7 @@ Required: Windows **64 bits**
 
 **WARNING**: virus scanners like Immunet, Windows Defender and Windows SmartScreen will give warnings and even throw away downloaded files; both StarCraft and the connector might be suspected. You may therefore have to disable virus scanners for this installation.
 
-1. Download the ​[StarCraft ZIP file](https://surfdrive.surf.nl/files/index.php/s/ljIBYsOqJVO5rU2){:target="_blank"}
+1. Download the ​[StarCraft ZIP file](https://surfdrive.surf.nl/files/index.php/s/ljIBYsOqJVO5rU2)
 2. Unzip the file to ```C:\Starcraft```
 3. Download and install [JDK 7 or higher](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 3. Install [Eclipse](http://www.eclipse.org/downloads) (IDE for Java developers).
@@ -22,7 +22,7 @@ Required: Windows **64 bits**
  * Open the example mas2g file in your workspace and change ```"../../StarCraft connector.jar"``` to ```"StarCraft connector.jar"``` 
 8. Run ```C:\Starcraft\ChaosLauncher\Chaoslauncher``` (as administrator). You will get a warning about an incorrect path, click ok.
 9. Navigate to Settings > Installpath and set the Starcraft Install path to ```C:\Starcraft``` and restart the launcher at the prompt.
-10. Enable the checkboxes for the BWAPI Injector and W-mode in the ChaosLauncher.
+10. Enable the checkboxes for the BWAPI Injector and W-mode in the ChaosLauncher, and close it.
 11. Run the example mas2g file.
 12. Click on the start button in the ChaosLauncher.
 13. The first time the MAS plays on a map, it will take a while to load because of map generation (note that this can take up to 5 minutes depending on your system). You will also see a message saying: "Failed to load: AI module = NULL", this is correct.
