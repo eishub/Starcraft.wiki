@@ -20,11 +20,11 @@ Required: Windows **64 bits**
  * Click Finish
  * Copy the ```C:\Program Files\StarCraft Connector\StarCraft Connector.jar``` into your project in the Eclipse workspace 
  * Open the example mas2g file in your workspace and change ```"../../StarCraft connector.jar"``` to ```"StarCraft connector.jar"``` 
-8. Run ```C:\Starcraft\ChaosLauncher\Chaoslauncher``` (as administrator). You will get a warning about an incorrect path, click ok.
-9. Navigate to Settings > Installpath and set the Starcraft Install path to ```C:\Starcraft``` and restart the launcher at the prompt.
+8. Run ```C:\Starcraft\ChaosLauncher\Chaoslauncher.exe``` (as administrator). You will get a warning about an incorrect path, click OK.
+9. Navigate to Settings > Installpath and set the Starcraft xzInstall path to ```C:\Starcraft``` and restart the launcher at the prompt when you press OK.
 10. Enable the checkboxes for the BWAPI Injector and W-mode in the ChaosLauncher, and close it.
-11. Run the example mas2g file.
+11. Run the example mas2g file you just copied into your Eclipse workspace.
 12. Click on the start button in the ChaosLauncher.
-13. The first time the MAS plays on a map, it will take a while to load because of map generation (note that this can take up to 5 minutes depending on your system). You will also see a message saying: "Failed to load: AI module = NULL", this is correct.
-15. The environment manual is located [here](https://github.com/eishub/Starcraft/blob/master/doc/resources/Starcraft%20Environment%20Manual.pdf)
+13. The first time the MAS plays on a map, it will take a while to load because of map data generation for the AI (note that this can take up to 5 minutes depending on your system). You may also see a message saying: "Failed to load: AI module = NULL", this can be ignored. You should also uncheck 'Show Tips at Startup' and press OK the very first time you play a game.
+15. For further reading, the environment manual can be found [here](https://github.com/eishub/Starcraft/blob/master/doc/resources/Starcraft%20Environment%20Manual.pdf). Don't forget about the various GOAL documentation that is available [here](https://goalapl.atlassian.net/wiki/display/GOAL/Tutorials%2C+Documentation+and+Education) either.
 14. Enjoy the fun!
