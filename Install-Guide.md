@@ -6,7 +6,7 @@ Required: Windows **64 bits**
 
 1. Download the ​[StarCraft ZIP file](https://surfdrive.surf.nl/files/index.php/s/ljIBYsOqJVO5rU2)
 2. Unzip the file to ```C:\Starcraft```
-3. Download and installa 64-bits [JDK 7 or higher](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+3. Download and install a 64-bits [JDK 7 or higher](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 3. Install [Eclipse](http://www.eclipse.org/downloads) (IDE for Java developers).
 3. Install the [GOAL Eclipse plugin](http://goalhub.github.io/eclipse).
 4. Download and install the ([StarCraft Connector](https://github.com/eishub/Starcraft/releases)). We assume here you install in ```C:\Program Files\StarCraft Connector```
