@@ -10,21 +10,21 @@ Required: Windows **64 bits**
 3. Install [Eclipse](http://www.eclipse.org/downloads) (64-bits installer, IDE for Java developers).
 3. Install the [GOAL Eclipse plugin](http://goalhub.github.io/eclipse).
 4. Download and install the ([StarCraft Connector](https://github.com/eishub/Starcraft/releases)). We assume here you install in ```C:\Program Files\StarCraft Connector```
-6. Start Eclipse **(as administrator).**
+6. Start Eclipse
 7. Import an example project in Eclipse (in the GOAL perspective) as follows:
  * File/Import menu
- * GOAL Agent Programming / Existing GOAL project
+ * GOAL Agent Programming > Existing GOAL project
  * Enable "copy into workspace"
  * Browse to ```C:\Program Files\StarCraft Connector\ExampleBots```
  * Select a mas2g file from one of the examples and click Open
  * Click Finish
- * Copy the ```C:\Program Files\StarCraft Connector\StarCraft Connector.jar``` into your project in the Eclipse workspace 
- * Open the example mas2g file in your workspace and change ```"../../StarCraft connector.jar"``` to ```"StarCraft connector.jar"``` 
+ * Copy ```C:\Program Files\StarCraft Connector\StarCraft Connector.jar``` into your project in the Eclipse workspace 
+ * Open the example mas2g file in your workspace and change ```"../../StarCraft connector.jar"``` to ```"StarCraft connector.jar"```
 8. Run ```C:\Starcraft\ChaosLauncher\Chaoslauncher.exe``` (as administrator). You will get a warning about an incorrect path, click OK.
-9. Navigate to Settings > Installpath and set the Starcraft xzInstall path to ```C:\Starcraft``` and restart the launcher at the prompt when you press OK.
-10. Enable the checkboxes for the BWAPI Injector and W-mode in the ChaosLauncher, and close it.
-11. Run the example mas2g file you just copied into your Eclipse workspace.
-12. Click on the start button in the ChaosLauncher.
-13. The first time the MAS plays on a map, it will take a while to load because of map data generation for the AI (note that this can take up to 5 minutes depending on your system). You may also see a message saying: "Failed to load: AI module = NULL", this can be ignored. You should also uncheck 'Show Tips at Startup' and press OK the very first time you play a game.
-15. For further reading, the environment manual can be found [here](https://github.com/eishub/Starcraft/blob/master/doc/resources/Starcraft%20Environment%20Manual.pdf). Don't forget about the various GOAL documentation that is available [here](https://goalapl.atlassian.net/wiki/display/GOAL/Tutorials%2C+Documentation+and+Education) either.
+9. Navigate to Settings and set the Starcraft Installpath to ```C:\Starcraft``` and restart the launcher at the prompt when you press OK.
+10. Enable the checkboxes for the BWAPI Injector and W-mode in the ChaosLauncher, and close it (X).
+11. Run (or debug) the example mas2g file you just copied into your Eclipse workspace.
+12. The ChaosLauncher will automatically appear; click on the start button in the ChaosLauncher. Note that you need to close the ChaosLauncher when you make any changes in the mas2g init parameters to let them take effect; otherwise you can leave it open and press Start when needed (you do need to have closed StarCraft before starting a new run though).
+13. The first time when you play on a map, it will take a while to load because of map data generation for the AI (this can take up to 5 minutes depending on your system). You may also see an in-game message saying: "Failed to load: AI module = NULL", this can be ignored. You should also uncheck 'Show Tips at Startup' and press OK the very first time you play a game.
+15. For further reading, the environment manual can be found [here](https://github.com/eishub/Starcraft/blob/master/doc/resources/Starcraft%20Environment%20Manual.pdf). Don't forget about the various GOAL documentation that is available [here].(https://goalapl.atlassian.net/wiki/display/GOAL/Tutorials%2C+Documentation+and+Education) either.
 14. Enjoy the fun!
