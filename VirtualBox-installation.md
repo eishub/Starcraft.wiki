@@ -8,9 +8,7 @@ VirtualBox can be used to run Starcraft on other machines. For instance, OSX or 
 We tested on the following machine where we got acceptable performance 
 <table>
 <tr> <td>
-macbook pro 13 inch
-
-Retina, 13-inch, mid2014
+Retina Macbook Pro, 13-inch, mid2014
 
 10.12.3 sierra
 
