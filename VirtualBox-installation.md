@@ -1,4 +1,4 @@
-VirtualBox can be used to run Starcraft on other machines.
+VirtualBox can be used to run Starcraft on other machines. For instance, OSX or Windows 32 bit machines.
 
 # System Requirements
 We tested on the following machine where we got acceptable performance 
