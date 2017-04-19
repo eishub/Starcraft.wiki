@@ -1,5 +1,6 @@
 VirtualBox can be used to run Starcraft on other machines.
 
+# System Requirements
 We tested on the following machine where we got acceptable performance 
  * macbook pro 13 inch,
  * Retina, 13-inch, mid2014
@@ -8,6 +9,7 @@ We tested on the following machine where we got acceptable performance
  * 8GB 1600MHz DDR3
  * Intel Iris 1536Mb
 
+# Installation
 * Download VirtualBox from https://www.virtualbox.org/wiki/Downloads
 * install VirtualBox. Notice that VirtualBox will install several kernel extensions so you need admin rights and you may consider installing this on a copy of your OS. 
 * Download and install Windows in the virtual machine. 
