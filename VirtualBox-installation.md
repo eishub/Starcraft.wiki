@@ -24,3 +24,5 @@ Windows 10, 64 bit
  *  For students, can be downloaded free from http://www.academicshop.be/msdnaa/
  * You need to request "abonnement" with your TU mail ("bestelling"). You get an email with account info and therefrom you can download and install Windows.
 
+See for example https://www.extremetech.com/computing/198427-how-to-install-windows-10-in-a-virtual-machine (and https://www.howtogeek.com/213795/how-to-enable-intel-vt-x-in-your-computers-bios-or-uefi-firmware) for further instructions.
+
