@@ -1,7 +1,7 @@
 VirtualBox can be used to run Starcraft on other machines. For instance, OSX or Windows 32 bit machines.
 
 # System Requirements
-* Windows, Linux, Macintosh, or Solaris. See [supported hosts](https://www.virtualbox.org/manual/ch01.html#hostossupport)
+* Windows, Linux, Macintosh, or Solaris. See [supported hosts](https://www.virtualbox.org/manual/ch01.html#hostossupport); we actually tested on Macintosh 10.12 which is apparently not supported but works fine.
 
 
 We tested on the following machine where we got acceptable performance 
