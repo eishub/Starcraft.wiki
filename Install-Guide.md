@@ -15,7 +15,7 @@ Required: Windows **64 bits**
  * File > Import
  * GOAL Agent Programming > Existing GOAL project
  * Enable "copy into workspace"
- * Browse to ```C:\Program Files\StarCraft Connector\ExampleBots```
+ * Browse to ```C:\Program Files\StarCraft Connector\Simple Bots```
  * Select a mas2g file from one of the examples (i.e. one of the different races) and click Open
  * Click Finish
  * Copy ```C:\Program Files\StarCraft Connector\StarCraft Connector.jar``` into your project in Eclipse 
