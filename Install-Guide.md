@@ -21,7 +21,7 @@ If you do not have Windows 64 bit, please [install VirtualBox](https://github.co
  * Browse to ```C:\Program Files\StarCraft Connector\Simple Bots```
  * Select a mas2g file from one of the examples (i.e. one of the different races) and click Open
  * Click Finish
- * Copy ```C:\Program Files\StarCraft Connector\StarCraft Connector.jar``` into your project in Eclipse 
+ * Copy ```C:\Program Files\StarCraft Connector\StarCraft Connector.jar``` (and optionally the PDF guide) into your project in Eclipse 
  * Open the example mas2g file in your workspace and change ```"../../StarCraft connector.jar"``` to ```"StarCraft connector.jar"```
 8. Run ```C:\Starcraft\Chaoslauncher\Chaoslauncher.exe``` as administrator (right click on the file and select 'run as administrator'). You will get a warning about an incorrect path, click OK.
 9. Navigate to Settings and set the StarCraft "Installpath" to ```C:\Starcraft``` and disable the "Warn about missing adminprivileges checkbox". Then press OK and restart the launcher at the prompt.
