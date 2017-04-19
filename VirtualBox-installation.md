@@ -13,11 +13,12 @@ Retina Macbook Pro, 13-inch, mid2014<br>
 2.6 GHz intel core i5<br>
 8GB 1600MHz DDR3<br>
 Intel Iris 1536Mb<br>
+Windows 10, 64 bit
 </td></tr></table>
 
 # Installation
 * Download VirtualBox from https://www.virtualbox.org/wiki/Downloads
 * install VirtualBox. Notice that VirtualBox will install several kernel extensions so you need admin rights and you may consider installing this on a copy of your OS. 
-* Download and install Windows in the virtual machine. 
+* Download and install Windows 64 bit in the virtual machine. 
  *  For students, can be downloaded free from http://www.academicshop.be/msdnaa/
  * You need to request "abonnement" with your TU mail ("bestelling"). You get an email with account info and therefrom you can download and install Windows.
