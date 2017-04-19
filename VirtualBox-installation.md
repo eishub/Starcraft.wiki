@@ -8,3 +8,8 @@ We tested on the following machine where we got acceptable performance
  * 8GB 1600MHz DDR3
  * Intel Iris 1536Mb
 
+* Download VirtualBox from https://www.virtualbox.org/wiki/Downloads
+* install VirtualBox. Notice that VirtualBox will install several kernel extensions so you need admin rights and you may consider installing this on a copy of your OS. 
+* Download and install Windows in the virtual machine. 
+ *  For students, can be downloaded free from http://www.academicshop.be/msdnaa/
+ * You need to request "abonnement" with your TU mail ("bestelling"). You get an email with account info and therefrom you can download and install Windows.
