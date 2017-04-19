@@ -5,6 +5,8 @@ VirtualBox can be used to run Starcraft on other machines. For instance, OSX or 
  * enable hardware virtualization for the particular VM for which you want 64-bit support; software virtualization is not supported for 64-bit VMs.
  * If you want to use 64-bit guest support on a 32-bit host operating system, you must also select a 64-bit operating system for the particular VM. Since supporting 64 bits on 32-bit hosts incurs additional overhead, VirtualBox only enables this support upon explicit request.
 
+See [http://www.virtualbox.org/manual/ch03.html#intro-64bitguests](supported OSs) for the fine details.
+
 We tested on the following machine where we got acceptable performance 
 <table>
 <tr> <td>
