@@ -1,13 +1,17 @@
 VirtualBox can be used to run Starcraft on other machines. For instance, OSX or Windows 32 bit machines.
 
 # System Requirements
+ * 64-bit processor with hardware virtualization support (see chapter 1.2, Software vs. hardware virtualization (VT-x and AMD-V), page 11).
+ * enable hardware virtualization for the particular VM for which you want 64-bit support; software virtualization is not supported for 64-bit VMs.
+ * If you want to use 64-bit guest support on a 32-bit host operating system, you must also select a 64-bit operating system for the particular VM. Since supporting 64 bits on 32-bit hosts incurs additional overhead, VirtualBox only enables this support upon explicit request.
+
 We tested on the following machine where we got acceptable performance 
- * macbook pro 13 inch,
- * Retina, 13-inch, mid2014
- * 10.12.3 sierra
- * 2.6 GHz intel core i5
- * 8GB 1600MHz DDR3
- * Intel Iris 1536Mb
+` * macbook pro 13 inch,`
+ `* Retina, 13-inch, mid2014`
+ `* 10.12.3 sierra`
+ `* 2.6 GHz intel core i5`
+ `* 8GB 1600MHz DDR3`
+ `* Intel Iris 1536Mb`
 
 # Installation
 * Download VirtualBox from https://www.virtualbox.org/wiki/Downloads
