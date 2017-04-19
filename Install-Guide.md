@@ -1,8 +1,10 @@
-### How to install
 
+# Requirements
 Required: Windows **64 bits**
+
 If you do not have Windows 64 bit, please follow the instructions on [VirtualBox-installation] to install and run Windows64 on your machine, and then follow the entire procedure below all in Windowss 64 on the VirtualBox. 
 
+# Installation
 **WARNING**: virus scanners like Immunet, Windows Defender and Windows SmartScreen may give warnings and even throw away downloaded files; both StarCraft and the connector might be suspected. You may therefore have to disable virus scanners for this installation.
 
 1. Download the ​[StarCraft ZIP file](https://surfdrive.surf.nl/files/index.php/s/ljIBYsOqJVO5rU2) (v1.6.1 with Chaoslauncher included)
