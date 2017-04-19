@@ -18,7 +18,7 @@ Windows 10, 64 bit
 # Installation
 * Download VirtualBox from https://www.virtualbox.org/wiki/Downloads
 * install VirtualBox. Notice that VirtualBox will install several kernel extensions so you need admin rights and you may consider installing this on a copy of your OS. 
-* Make a 30GB paritition (full install seems to take about 20GB).
+* Make a 30GB partition for the VM (full install seems to take about 20GB).
 * Set memory of the virtual machine to 2GB (default 512MB seems a bit tight).
 * Download and install Windows 64 bit in the virtual machine. 
  *  For students, can be downloaded free from http://www.academicshop.be/msdnaa/
