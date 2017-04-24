@@ -2,7 +2,7 @@
 # Requirements
 Required: Windows **64 bits**
 
-If you do not have Windows 64 bit, see [install VirtualBox](https://github.com/eishub/Starcraft/wiki/VirtualBox-installation) and then follow the entire procedure below in the virtual machine.
+If you do not have Windows 64 bit, see [VirtualBox installation](https://github.com/eishub/Starcraft/wiki/VirtualBox-installation) and then follow the entire procedure below in the virtual machine.
 
 # Installation
 **WARNING**: virus scanners like Immunet, Windows Defender and Windows SmartScreen may give warnings and even throw away downloaded files; both StarCraft and the connector might be suspected. You may therefore have to disable virus scanners for this installation.
@@ -30,4 +30,3 @@ If you do not have Windows 64 bit, see [install VirtualBox](https://github.com/e
 12. The Chaoslauncher will automatically appear now; click on the start button in the Chaoslauncher to begin. Note that you need to close the Chaoslauncher before running a mas2g after you made any change to the init parameters to let them take effect; otherwise you can leave it open and press Start when needed (you do need to have closed StarCraft before starting a new run though).
 13. The first time when you play on a map, it will take a while to load because of map data generation for the AI (this can take up to 5 minutes depending on your system). You may also see an in-game message saying: "Failed to load: AI module = NULL", this can be ignored. You should also uncheck 'Show Tips at Startup' and press OK the very first time you play a game, and you might need to skip some intro's the very first time as well by just clicking in the game window.
 15. For further reading, the environment manual can be found [here](https://github.com/eishub/Starcraft/blob/master/doc/Resources/StarCraft%20Environment%20Manual.pdf). Don't forget about the various GOAL documentation that is available [here](https://goalapl.atlassian.net/wiki/display/GOAL/Tutorials%2C+Documentation+and+Education) either.
-14. Enjoy the fun!
