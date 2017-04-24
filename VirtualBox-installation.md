@@ -26,4 +26,4 @@ Windows 10, 64 bit
 
 See for example https://www.extremetech.com/computing/198427-how-to-install-windows-10-in-a-virtual-machine (and https://www.howtogeek.com/213795/how-to-enable-intel-vt-x-in-your-computers-bios-or-uefi-firmware) for further instructions.
 
-An alternative solution is to download a prepared VM from Microsoft that is valid for 90 days: https://developer.microsoft.com/en-us/microsoft-edge/tools/vms
+An alternative solution is to download a prepared VM from Microsoft (Edge on Windows 10) that is valid for 90 days: https://developer.microsoft.com/en-us/microsoft-edge/tools/vms
