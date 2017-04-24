@@ -7,7 +7,7 @@ If you do not have Windows 64 bit, see [VirtualBox installation](https://github.
 # Installation
 **WARNING**: virus scanners like Immunet, Windows Defender and Windows SmartScreen may give warnings and even throw away downloaded files; both StarCraft and the connector might be suspected. You may therefore have to disable virus scanners for this installation.
 
-1. Download the ​[StarCraft ZIP file](https://surfdrive.surf.nl/files/index.php/s/ljIBYsOqJVO5rU2) (v1.6.1 with Chaoslauncher included)
+1. Download the ​[StarCraft ZIP file](https://surfdrive.surf.nl/files/index.php/s/ljIBYsOqJVO5rU2) (v1.6.1 with BWAPI/Chaoslauncher included)
 2. Unzip the file to ```C:\``` so you will get a ```Starcraft``` directory there.
 3. Download and install a 64-bits [JDK 7 or higher](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 3. Install [Eclipse](http://www.eclipse.org/downloads) (64-bits installer, IDE for Java developers).
