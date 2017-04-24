@@ -20,10 +20,7 @@ Windows 10, 64 bit
 * Make at least a 30GB partition for the VM.
 * Set the memory available to the VM to at least 2GB.
 * Download and install Windows 10 **64 bit** in the VM (mount ISO). 
- * For students, Windows can be downloaded for free from http://www.academicshop.be/msdnaa
- * You need to request "abonnement" with your TU mail ("bestelling"). After this order process you will get an email with account info and therefrom you can download and install Windows.
- * NOTE: the academicshop only offers a .exe download that, when run, unzips itself to an ISO file that you can use for installation. Unfortunately, to do this you must have a working Windows machine first.
+ * For students, Windows can be downloaded for free from http://www.academicshop.be/msdnaa. You need to request "abonnement" with your TU mail ("bestelling"). After this order process you will get an email with account info and therefrom you can download and install Windows.
+ * NOTE: the academicshop only offers a .exe download that, when run, unzips itself to an ISO file that you can use for installation. Unfortunately, to do this you must have a working Windows machine first. An alternative solution is to download a prepared VM from Microsoft (Edge on Windows 10) that is valid for 90 days: https://developer.microsoft.com/en-us/microsoft-edge/tools/vms
 
 See for example https://www.extremetech.com/computing/198427-how-to-install-windows-10-in-a-virtual-machine (and https://www.howtogeek.com/213795/how-to-enable-intel-vt-x-in-your-computers-bios-or-uefi-firmware) for further instructions.
-
-An alternative solution is to download a prepared VM from Microsoft (Edge on Windows 10) that is valid for 90 days: https://developer.microsoft.com/en-us/microsoft-edge/tools/vms
