@@ -1,4 +1,4 @@
-VirtualBox can be used to run StarCraft for AI projects on other operating systems than Windows 64 bit. For instance, OSX or Windows 32 bit.
+VirtualBox can be used to run StarCraft for AI projects on other operating systems than Windows 64 bit. For instance, macOS or Windows 32 bit.
 
 # System Requirements
 * Windows, Linux, Macintosh, or Solaris. See [supported hosts](https://www.virtualbox.org/manual/ch01.html#hostossupport).
