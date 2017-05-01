@@ -6,12 +6,11 @@ VirtualBox can be used to run StarCraft for AI projects on other operating syste
 We tested on the following machine where we got acceptable performance:
 <table>
 <tr> <td>
-Retina Macbook Pro, 13-inch, mid2014<br>
-10.12.3 sierra<br>
-2.6 GHz intel core i5<br>
+Retina Macbook Pro mid2014<br>
+macOS 10.12.3<br>
+2.6 GHz Intel i5<br>
 8GB 1600MHz DDR3<br>
-Intel Iris 1536Mb<br>
-Windows 10, 64 bit
+Intel Iris 1536Mb
 </td></tr></table>
 
 # Installation
