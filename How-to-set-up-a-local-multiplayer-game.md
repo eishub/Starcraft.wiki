@@ -1,3 +1,4 @@
+2. If you have not created a profile in StarCraft yet, start StarCraft and click on multiplayer -> LAN to create a profile. Close StarCraft.
 1. Make sure the Chaoslauncher is closed.
 2. Change the auto_menu parameter value to: LAN on both projects.
 3. Run the first GOAL project and press start at the Chaoslauncher.
