@@ -1,6 +1,7 @@
 
 # Requirements
 Required: Windows **64 bits**
+A connector release before version 3.2 (we still need to update these instructions for that release!)
 
 If you do not have Windows 64 bit, see [VirtualBox installation](https://github.com/eishub/Starcraft/wiki/VirtualBox-installation) and then follow the entire procedure below in the virtual machine.
 
