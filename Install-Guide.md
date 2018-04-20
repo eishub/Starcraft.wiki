@@ -8,8 +8,8 @@ If you do not have Windows, see [VirtualBox installation](https://github.com/eis
 **WARNING**: virus scanners like Immunet, Windows Defender and Windows SmartScreen may give warnings and even throw away downloaded files; both StarCraft and the connector might be suspected. You may therefore have to disable virus scanners for this installation.
 
 1. Download either the x64 or x86 Starcraft ZIP (note: this depends on your Java installation, not your Windows architecture).
-* [StarCraft ZIP file (x64 Java)](https://files.fm/u/mjxzv8sq)  
-* [StarCraft ZIP file (x86 Java)](https://files.fm/u/dzygkjmj)
+* [StarCraft ZIP file (x64 Java)](https://files.fm/u/9ze7dhwn#_)  
+* [StarCraft ZIP file (x86 Java)](https://files.fm/u/tfnc5geg#_)
 2. Unzip the file to ```C:\``` so you will get a ```Starcraft``` directory there.
 3. Download and install a [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 4. Install [Eclipse](http://www.eclipse.org/downloads) (IDE for Java developers).
