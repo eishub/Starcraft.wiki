@@ -7,7 +7,7 @@ If you do not have Windows, see [VirtualBox installation](https://github.com/eis
 # Installation
 **WARNING**: virus scanners like Immunet, Windows Defender and Windows SmartScreen may give warnings and even throw away downloaded files; both StarCraft and the connector might be suspected. You may therefore have to disable virus scanners for this installation.
 
-1. Download either the x64 or x86 Starcraft ZIP (note: this depends on your Java installation, not your Windows architecture).
+1. Download either the x64 or x86 Starcraft ZIP (note: this depends on your Java installation only, so not on your Windows architecture).
 * [StarCraft ZIP file (x64 Java)](https://surfdrive.surf.nl/files/index.php/s/LrLAWlcxRywWol3)  
 * [StarCraft ZIP file (x86 Java)](https://surfdrive.surf.nl/files/index.php/s/a95V7IkUVyBd5Ak)
 2. Unzip the file to ```C:\``` so you will get a ```Starcraft``` directory there.
