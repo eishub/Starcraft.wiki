@@ -2,8 +2,6 @@
 # Requirements
 Required: Windows (XP or up)
 
-A connector release (version 3.2 or up)
-
 If you do not have Windows, see [VirtualBox installation](https://github.com/eishub/Starcraft/wiki/VirtualBox-installation) and then follow the entire procedure below in the virtual machine.
 
 # Installation
@@ -16,7 +14,7 @@ If you do not have Windows, see [VirtualBox installation](https://github.com/eis
 3. Download and install a [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 4. Install [Eclipse](http://www.eclipse.org/downloads) (IDE for Java developers).
 5. Install the [GOAL plugin for Eclipse](https://goalapl.atlassian.net/wiki/display/GOAL/Download+and+Install+GOAL).
-6. Download the ```ProMAS_Starter_Pack.zip``` from [Connector Releases](https://github.com/eishub/Starcraft/releases) and unzip this somewhere.
+6. Download the ```ProMAS_Starter_Pack.zip``` from the latest [Connector Release](https://github.com/eishub/Starcraft/releases) and unzip this somewhere.
 7. Start Eclipse and switch to the GOAL perspective.
 8. Import an example project as follows:
  * File > Import
