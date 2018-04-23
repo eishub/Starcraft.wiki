@@ -7,13 +7,13 @@ If you do not have Windows, see [VirtualBox installation](https://github.com/eis
 # Installation
 **WARNING**: virus scanners like Immunet, Windows Defender and Windows SmartScreen may give warnings and even throw away downloaded files; both StarCraft and the connector might be suspected. You may therefore have to disable virus scanners for this installation.
 
-1. Download either the x64 or x86 Starcraft ZIP (note: this depends on your Java installation only, so not on your Windows architecture).
+1. Download and install a [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+2. Install [Eclipse](http://www.eclipse.org/downloads) (IDE for Java developers).
+3. Install the [GOAL plugin for Eclipse](https://goalapl.atlassian.net/wiki/display/GOAL/Download+and+Install+GOAL).
+4. Download either the x64 or x86 Starcraft ZIP (note: this depends on your Java installation only, so not on your Windows architecture).
 * [StarCraft ZIP file (x64 Java)](https://surfdrive.surf.nl/files/index.php/s/LrLAWlcxRywWol3)  
 * [StarCraft ZIP file (x86 Java)](https://surfdrive.surf.nl/files/index.php/s/a95V7IkUVyBd5Ak)
-2. Unzip the file to ```C:\``` so you will get a ```Starcraft``` directory there.
-3. Download and install a [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-4. Install [Eclipse](http://www.eclipse.org/downloads) (IDE for Java developers).
-5. Install the [GOAL plugin for Eclipse](https://goalapl.atlassian.net/wiki/display/GOAL/Download+and+Install+GOAL).
+5. Unzip the file to ```C:\``` so you will get a ```Starcraft``` directory there.
 6. Download the ```ProMAS_Starter_Pack.zip``` from the latest [Connector Release](https://github.com/eishub/Starcraft/releases) and unzip this somewhere.
 7. Start Eclipse and switch to the GOAL perspective.
 8. Import an example project as follows:
