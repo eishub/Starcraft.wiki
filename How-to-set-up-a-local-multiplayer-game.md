@@ -1,4 +1,4 @@
-## **Multiplayer game with 2 laptops**
+## **Multiplayer game with two laptops**
 
 1. If you have not created a multi-player profile in StarCraft yet, start StarCraft (without the Chaoslauncher or through the Chaoslauncher with BWAPI disabled) and click on multiplayer -> LAN (UDP) -> Ok to create a profile. Close StarCraft afterwards.
 2. Change the auto_menu parameter in your MAS2G value to: LAN on both projects.
